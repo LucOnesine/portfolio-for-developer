@@ -22,7 +22,7 @@ const staticProjects: StaticProjectInfo[] = [
   {
     id: 1,
     image: '/K2TH.jpg',
-    tags: ['Kotlin', 'SQLite'],
+    tags: ['React Native', 'SQLite'],
     link: '#projects',
     category: 'Mobile',
     demoLink: 'http://localhost:5172/',

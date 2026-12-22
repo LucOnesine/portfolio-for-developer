@@ -363,17 +363,17 @@ export const translations = {
         {
           id: 1,
           title: 'K2TH : Application mobile de Code, Technique, Histoire et chant pour les scouts',
-          description: 'Application mobile avec Kotlin et SQLite qui permet d\'apprendre et simuler les codes techniques, l\'histoire et les chants scouts.',
-          fullDescription: 'K2TH est une application mobile fonctionnant à 100% hors-ligne développée spécifiquement pour les scouts. Elle réunit un traducteur interactif de codes secrets (Morse, Sémaphore, Avocat, etc.), un recueil de chants avec partitions, des fiches de nœuds et un module d\'histoire scout. Développée nativement en Kotlin avec SQLite.',
+          description: 'Application mobile avec React Native et SQLite qui permet d\'apprendre et simuler les codes techniques, l\'histoire et les chants scouts.',
+          fullDescription: 'K2TH est une application mobile fonctionnant à 100% hors-ligne développée spécifiquement pour les scouts. Elle réunit un traducteur interactif de codes secrets (Morse, Sémaphore, Avocat, etc.), un recueil de chants avec partitions, des fiches de nœuds et un module d\'histoire scout. Développée nativement en React Native avec SQLite.',
           status: 'En cours de développement (Application Mobile Locale)',
-          screenshots: ['/K2TH.jpg', '/WhatsApp Image 2026-07-02 at 14.12.27.jpeg', '/WhatsApp Image 2026-07-02 at 14.12.27 (1).jpeg'],
+          screenshots: ['/K2TH.jpg'],
           features: [
             'Traducteur interactif Morse & Sémaphore avec prévisualisation en temps réel',
             'Bibliothèque de chants scouts hors-ligne avec paroles et accords',
             'Base de données SQLite ultra rapide pour un accès instantané sans réseau',
             'Modules d\'apprentissage et de progression des badges scouts',
           ],
-          architecture: 'Android Native (Kotlin), SQLite, Android Jetpack, Design System Material 3',
+          architecture: 'React Native , SQLite, Android Jetpack, Design System Material 3',
           category: 'Mobile',
         },
         {
